@@ -1,0 +1,19 @@
+# Favicon Placeholder
+
+This is a placeholder for the favicon file.
+
+Please replace this file with your actual favicon:
+assets/icons/favicon.ico
+
+You can generate a favicon from an image using:
+- https://favicon.io/
+- https://realfavicongenerator.net/
+- Online tools or image editing software
+
+Recommended sizes:
+- 16x16 pixels (for browser tabs)
+- 32x32 pixels (for Windows taskbar)
+- 192x192 pixels (for Android)
+- 512x512 pixels (for iOS)
+
+The favicon should be a simple, recognizable version of your logo or initials.
