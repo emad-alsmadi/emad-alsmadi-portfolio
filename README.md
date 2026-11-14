@@ -1,3 +1,4 @@
+
 # Emad Alsmadi - Portfolio Website
 
 A professional, modern, and responsive portfolio website for Emad Alsmadi, a Full-Stack Software Engineer.
@@ -407,5 +408,3 @@ This project is for personal use. Feel free to use it as a template for your own
 
 ---
 
-**Last Updated**: November 2025
-**Version**: 1.0.0
