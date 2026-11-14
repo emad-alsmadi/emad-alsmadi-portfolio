@@ -18,6 +18,10 @@
   const revealElements = document.querySelectorAll(
     '.reveal, .reveal-left, .reveal-right',
   );
+  const themeToggle = document.getElementById('theme-toggle');
+  const themeColorMeta = document.getElementById('theme-color-meta');
+  const THEME_STORAGE_KEY = 'portfolio-theme';
+  const prefersLightTheme = window.matchMedia('(prefers-color-scheme: light)');
 
   // Check for reduced motion preference
   const prefersReducedMotion = window.matchMedia(
@@ -152,7 +156,7 @@
 
         if (targetElement) {
           const offsetTop = targetElement.offsetTop - 80; // Account for navbar height
-          smoothScrollTo(offsetTop);
+          window.scrollTo({ top: offsetTop, behavior: 'auto' });
 
           // Close mobile menu if open
           closeMobileMenu();
@@ -360,6 +364,91 @@
   }
 
   // ============================================
+  // THEME
+  // ============================================
+
+  function getStoredTheme() {
+    try {
+      const theme = localStorage.getItem(THEME_STORAGE_KEY);
+      return theme === 'light' || theme === 'dark' ? theme : null;
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function getPreferredTheme() {
+    return prefersLightTheme.matches ? 'light' : 'dark';
+  }
+
+  function getCurrentTheme() {
+    return document.documentElement.getAttribute('data-theme') === 'light'
+      ? 'light'
+      : 'dark';
+  }
+
+  function applyTheme(theme, persist = false) {
+    document.documentElement.setAttribute('data-theme', theme);
+    document.documentElement.style.colorScheme = theme;
+
+    if (themeColorMeta) {
+      themeColorMeta.setAttribute(
+        'content',
+        theme === 'light' ? '#F8FAFC' : '#0B1020',
+      );
+    }
+
+    if (persist) {
+      try {
+        localStorage.setItem(THEME_STORAGE_KEY, theme);
+      } catch (error) {}
+    }
+
+    updateThemeToggle();
+  }
+
+  function updateThemeToggle() {
+    if (!themeToggle) return;
+
+    const currentTheme = getCurrentTheme();
+    const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
+    const translationKey =
+      nextTheme === 'light' ? 'theme.switchToLight' : 'theme.switchToDark';
+    const fallbackLabel =
+      nextTheme === 'light' ? 'Switch to light mode' : 'Switch to dark mode';
+    const label =
+      window.i18n && typeof window.i18n.t === 'function'
+        ? window.i18n.t(translationKey)
+        : fallbackLabel;
+
+    themeToggle.setAttribute('aria-label', label);
+    themeToggle.setAttribute('title', label);
+  }
+
+  function initThemeToggle() {
+    if (!themeToggle) return;
+
+    applyTheme(getStoredTheme() || getPreferredTheme());
+
+    themeToggle.addEventListener('click', function () {
+      applyTheme(getCurrentTheme() === 'dark' ? 'light' : 'dark', true);
+    });
+
+    if (typeof prefersLightTheme.addEventListener === 'function') {
+      prefersLightTheme.addEventListener('change', function () {
+        if (!getStoredTheme()) {
+          applyTheme(getPreferredTheme());
+        }
+      });
+    } else if (typeof prefersLightTheme.addListener === 'function') {
+      prefersLightTheme.addListener(function () {
+        if (!getStoredTheme()) {
+          applyTheme(getPreferredTheme());
+        }
+      });
+    }
+  }
+
+  // ============================================
   // UTILITY FUNCTIONS
   // ============================================
 
@@ -372,6 +461,7 @@
   function initLanguageListener() {
     document.addEventListener('languageChanged', function (e) {
       applyTranslations();
+      updateThemeToggle();
     });
   }
 
@@ -379,6 +469,7 @@
   function init() {
     initLanguageListener();
     applyTranslations(); // Apply initial translations
+    initThemeToggle();
     initSmoothScrolling();
     initMobileNav();
     initNavbarScroll();

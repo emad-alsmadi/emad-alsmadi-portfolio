@@ -10,6 +10,12 @@ const en = {
     contact: 'Contact',
   },
 
+  // Theme Toggle
+  theme: {
+    switchToLight: 'Switch to light mode',
+    switchToDark: 'Switch to dark mode',
+  },
+
   // Hero Section
   hero: {
     greeting: "HELLO, I'M",

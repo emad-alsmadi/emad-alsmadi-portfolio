@@ -10,6 +10,12 @@ const ar = {
     contact: 'تواصل',
   },
 
+  // Theme Toggle
+  theme: {
+    switchToLight: 'التبديل إلى الوضع الفاتح',
+    switchToDark: 'التبديل إلى الوضع الداكن',
+  },
+
   // Hero Section
   hero: {
     greeting: 'مرحباً، أنا',
