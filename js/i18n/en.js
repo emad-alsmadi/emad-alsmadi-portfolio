@@ -178,6 +178,15 @@ const en = {
           'Dark mode in the dashboard',
           'Full Arabic & English support in store and dashboard',
         ],
+        groups: [
+          'Browse & discover',
+          'Checkout & delivery',
+          'Orders & after-sales',
+          'Account, reviews & support',
+          'Dashboard: sales, products & orders',
+          'Dashboard: marketing & content',
+          'Settings & platform',
+        ],
       },
       unijoy: {
         category: 'University Events Platform',
@@ -214,6 +223,14 @@ const en = {
           'Contact page & student reviews',
           'Light & dark mode',
           'Full Arabic & English support',
+        ],
+        groups: [
+          'Discover & book',
+          'Your bookings',
+          'For organizers',
+          'Event day',
+          'Administration',
+          'Platform',
         ],
       },
       syrhealth: {
@@ -276,6 +293,16 @@ const en = {
           'Account security with email & WhatsApp verification',
           'Full Arabic & English support',
         ],
+        groups: [
+          'Find a doctor & book',
+          'Care & medical records',
+          'Clinic finances',
+          'Staff portals',
+          'Administration',
+          'Monitoring & communication',
+          'Catalogs & medical content',
+          'Platform & security',
+        ],
       },
       ibtisama: {
         category: 'Dental Clinic Platform',
@@ -307,6 +334,14 @@ const en = {
           'Separate roles for patients, reception & admin',
           'Full Arabic interface (RTL)',
         ],
+        groups: [
+          'Explore the clinic',
+          'Book & manage appointments',
+          'Patient account',
+          'Clinic dashboard',
+          'Dentists, services & patients',
+          'Access & language',
+        ],
       },
       lifeos: {
         category: 'AI Productivity',
@@ -330,6 +365,12 @@ const en = {
           'Admin panel for user management & roles',
           'Landing page with interactive AI demo',
           'Arabic & English landing page',
+        ],
+        groups: [
+          'Planning & goals',
+          'Daily execution',
+          'Overview',
+          'Account & platform',
         ],
       },
       lawaen: {
@@ -357,6 +398,14 @@ const en = {
           'Responsive design for phones & large screens',
           'Arabic & English with RTL/LTR switching',
         ],
+        groups: [
+          'Discover places',
+          'Business profile',
+          'Menu, offers & events',
+          'Ratings & comments',
+          'Notifications',
+          'Design & language',
+        ],
       },
       dentalclinic: {
         category: 'Dental Clinic Website',
@@ -380,6 +429,12 @@ const en = {
           'Secure admin-only access',
           'Responsive design for all screens',
           'Arabic interface',
+        ],
+        groups: [
+          'For patients',
+          'About the clinic',
+          'Admin dashboard',
+          'Design & language',
         ],
       },
     },
