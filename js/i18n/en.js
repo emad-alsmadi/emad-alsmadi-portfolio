@@ -1,6 +1,13 @@
 // English translations
 const en = {
-  // Navigation
+  a11y: {
+    skip: 'Skip to main content',
+    mainNav: 'Main',
+    home: 'Emad Alsmadi — home',
+    menu: 'Open menu',
+    menuClose: 'Close menu',
+  },
+
   nav: {
     home: 'Home',
     about: 'About',
@@ -10,120 +17,94 @@ const en = {
     contact: 'Contact',
   },
 
-  // Theme Toggle
   theme: {
     switchToLight: 'Switch to light mode',
     switchToDark: 'Switch to dark mode',
   },
 
-  // Hero Section
   hero: {
-    greeting: "HELLO, I'M",
+    status: 'Open to new opportunities',
     title: 'Emad Alsmadi',
     subtitle: 'Full-Stack Software Engineer',
+    role: 'Full-stack engineer building <mark>reliable, bilingual web products</mark> — from API to interface.',
     description:
-      'I build scalable web applications, intelligent digital solutions, and modern user experiences that solve real-world problems.',
-    exploreProjects: 'Explore My Projects',
-    contactMe: 'Contact Me',
+      'I design and ship React & Next.js front-ends backed by Node.js APIs — role-based dashboards, booking platforms and e-commerce, in Arabic and English.',
+    exploreProjects: 'View selected work',
+    contactMe: 'Get in touch',
     downloadCV: 'Download CV',
+    badgeFront: 'Frontend',
+    badgeBack: 'Backend',
   },
 
-  // About Section
   about: {
-    label: 'About Me',
-    title: 'Who I Am',
+    label: 'About',
+    title: 'I build the whole product — not just the screen.',
+    intro: 'Three years of shipping full-stack web apps for commerce, healthcare and education.',
     description1:
-      "I'm a Full-Stack Software Engineer with a passion for building reliable, scalable, and user-focused web applications. With over 3 years of experience, I've had the privilege of working on diverse projects ranging from e-commerce platforms to healthcare management systems.",
+      "I'm a full-stack software engineer with 3+ years of experience shipping web applications end to end — from database schema and REST API to the last pixel of the interface.",
     description2:
-      'My expertise spans the entire development stack - from crafting responsive, accessible frontends using React and Next.js, to building robust backend APIs with Node.js and Express, to designing efficient database schemas with MongoDB.',
+      'On the front end I work in React, Next.js and TypeScript; on the back end, Node.js, Express and MongoDB. My work spans e-commerce platforms, healthcare systems and internal dashboards.',
     description3:
-      "I believe in writing clean, maintainable code and following best practices. I'm constantly learning new technologies and approaches to stay at the forefront of web development.",
+      'I care about clean architecture, accessible interfaces and Arabic/English experiences that feel native in both directions.',
+    now: {
+      label: 'Currently',
+      role: 'Software Engineer at llill, leading the front end of a recruitment platform.',
+      location: 'Syria',
+      status: 'Open to new opportunities',
+    },
+    focusTitle: 'What I focus on',
     features: {
       frontend: {
         title: 'Frontend Engineering',
-        desc: 'Creating beautiful, responsive interfaces',
+        desc: 'Responsive, accessible interfaces in React & Next.js',
       },
       backend: {
         title: 'Backend Development',
-        desc: 'Building scalable server-side solutions',
+        desc: 'Node.js & Express services built to scale',
       },
       api: {
-        title: 'REST API Integration',
-        desc: 'Connecting systems and services',
+        title: 'API Design & Integration',
+        desc: 'Clean REST contracts between systems',
       },
       database: {
-        title: 'Database Design',
-        desc: 'Modeling efficient data structures',
+        title: 'Data Modeling',
+        desc: 'MongoDB & SQL schemas that stay fast',
       },
       auth: {
-        title: 'Authentication & RBAC',
-        desc: 'Securing applications with role-based access',
+        title: 'Auth & Access Control',
+        desc: 'JWT sessions and role-based permissions',
       },
       performance: {
-        title: 'Performance Optimization',
-        desc: 'Building fast, efficient applications',
+        title: 'Performance',
+        desc: 'Server rendering, code-splitting, lean assets',
       },
     },
     stats: {
-      years: 'Years Experience',
-      projects: 'Projects Completed',
+      years: 'Years of experience',
+      projects: 'Projects delivered',
       tech: 'Technologies',
-      learning: 'Learning & Growing',
     },
   },
 
-  // Skills Section
   skills: {
-    label: 'Technical Expertise',
-    title: 'Skills & Technologies',
+    label: 'Skills',
+    title: 'The tools I reach for',
+    intro: 'A focused stack, used in production — grouped by where it lives.',
+    marqueeLabel: 'Core stack',
+    countLabel: 'skills',
     categories: {
-      frontend: {
-        title: 'Frontend Development',
-        skills: [
-          'HTML5',
-          'CSS3',
-          'JavaScript',
-          'TypeScript',
-          'React.js',
-          'Next.js',
-          'Tailwind CSS',
-          'Redux Toolkit',
-        ],
-      },
-      backend: {
-        title: 'Backend Development',
-        skills: [
-          'Node.js',
-          'Express.js',
-          'REST APIs',
-          'JWT Authentication',
-          'Role-Based Access Control',
-        ],
-      },
-      database: {
-        title: 'Databases',
-        skills: ['MongoDB', 'Mongoose', 'MySQL', 'SQL'],
-      },
-      tools: {
-        title: 'Tools & Engineering',
-        skills: [
-          'Git',
-          'GitHub',
-          'Linux',
-          'Postman',
-          'ESLint',
-          'Prettier',
-          'Agile Development',
-          'Requirements Analysis',
-        ],
-      },
+      frontend: { title: 'Frontend Development' },
+      backend: { title: 'Backend Development' },
+      database: { title: 'Databases' },
+      tools: { title: 'Tools & Engineering' },
     },
   },
 
-  // Projects Section
   projects: {
-    label: 'Portfolio',
-    title: 'Featured Projects',
+    label: 'Work',
+    title: 'Selected projects',
+    intro: 'Production apps built end to end. Open any card for the full breakdown.',
+    filterLabel: 'Filter projects',
     filters: {
       all: 'All',
       fullstack: 'Full-Stack',
@@ -132,9 +113,21 @@ const en = {
       healthcare: 'Healthcare',
       ai: 'AI',
     },
-    featured: 'Featured',
-    liveDemo: 'Live Demo',
-    github: 'GitHub',
+    live: 'Live',
+    code: 'Code',
+    details: 'Details',
+    liveDemo: 'Live demo',
+    github: 'Source code',
+    spot: {
+      challenge: 'Challenge',
+      approach: 'Approach',
+      outcome: 'Outcome',
+    },
+    dialog: {
+      features: 'Key features',
+      stack: 'Tech stack',
+      close: 'Close',
+    },
     items: {
       trendvaulta: {
         category: 'E-commerce Platform',
@@ -171,20 +164,64 @@ const en = {
         ],
       },
       syrhealth: {
-        category: 'Healthcare Platform',
+        category: 'Integrated Healthcare System',
         description:
-          'A comprehensive digital healthcare ecosystem connecting patients, doctors, secretaries and administrators on a single platform. It manages the full patient journey, from finding a doctor and booking an appointment to the visit, prescription and follow-up, with strong protection for medical data privacy.',
+          'A comprehensive digital healthcare system that manages the entire patient journey, from booking to treatment and follow-up. It gives doctors everything they need to run their clinic: appointments, visits, prescriptions, lab and radiology, medical records and finances, supported by their secretaries. Administrators get a full control panel to verify doctors, manage accounts and permissions, follow appointments and complaints, publish medical content and monitor everything that happens on the platform.',
+        spot: {
+          challenge:
+            'A large medical system serving five groups (patients, doctors, secretaries, administrators and data-entry staff), each with its own needs and permissions, while handling highly sensitive medical data.',
+          approach:
+            'A dedicated portal for each group with tools fitted to its work, access to medical files only with the patient\'s consent and for a set period, and an audit log that records every action.',
+          outcome:
+            'A live platform at app.syrhealth.com that runs clinics medically and financially and gives administrators full oversight, in Arabic and English.',
+        },
         features: [
-          'Find Doctors by Specialty & Location',
-          'Appointment Booking, Schedules & Waitlist',
-          'Online Medical Consultations',
-          'Electronic Medical Records & Visit History',
-          'Prescriptions, Lab & Radiology Orders',
-          'Secretary Portal with Doctor-Set Permissions',
-          'Doctor Verification & Approval',
-          'Medical Library & Health Content',
-          'Complaints, Notifications & Analytics',
-          'Arabic & English',
+          'Doctor directory by specialty, location & rating',
+          'In-person & online appointment booking',
+          'Flexible work schedules with leave & exceptions',
+          'Rescheduling & attendance / no-show tracking',
+          'Priority waitlist with direct booking',
+          'Online consultations with replies & attachments',
+          'Documented visits with diagnoses & notes',
+          'Full medical profile: allergies, chronic conditions, blood type',
+          'Timeline of the patient\'s health history',
+          'Prescriptions with ready-made templates',
+          'Lab & radiology orders with uploaded results & reports',
+          'Referrals to other doctors & hospitals',
+          'Patient file uploads & PDF record export',
+          'Medical file access with patient consent & time limits',
+          'Clinical library of favorite medications & procedures',
+          'Directory of hospitals, labs, pharmacies & imaging centers',
+          'Clinic location on the map',
+          'Invoices, payments & refunds',
+          'Expenses, net profit & financial reports',
+          'Billing settings: currency, tax & discounts',
+          'Secretary portal for booking & patient registration',
+          'Admin dashboard with live platform statistics',
+          'Doctor verification review: license, specialty & location',
+          'Approval of doctor profile changes before publishing',
+          'Deleted doctor account restoration requests',
+          'Doctor management, suspension & performance analytics',
+          'Patient account management: suspend, activate & follow up',
+          'Secretary management with fine-grained permissions',
+          'Platform-wide appointment monitoring by doctor & status',
+          'Oversight of medical file access requests',
+          'Complaint handling with step-by-step follow-up to resolution',
+          'Targeted notifications & announcements by role or specialty',
+          'Medical specializations catalog',
+          'Medical facilities & hospitals linked to doctors',
+          'Service directory, providers & service types',
+          'Medical orders catalog: lab, imaging & procedures',
+          'Medical file options: allergy types & chronic conditions',
+          'Medical news & content with review and trusted sources',
+          'Content templates: medications, symptoms & conditions',
+          'Admin team accounts management',
+          'Audit log of medical data access & rejected attempts',
+          'Platform settings: name, logo & default language',
+          'Data-entry portal for content, services & catalogs',
+          'Public medical library of articles & tips',
+          'Account security with email & WhatsApp verification',
+          'Full Arabic & English support',
         ],
       },
       ibtisama: {
@@ -245,11 +282,11 @@ const en = {
     },
   },
 
-  // Experience Section
   experience: {
-    label: 'Career Path',
-    title: 'Professional Experience',
-    current: 'Present',
+    label: 'Experience',
+    title: "Where I've been building",
+    intro: 'Product teams and freelance clients, shipping to production since 2023.',
+    current: 'Current',
     jobs: {
       llill: {
         title: 'Software Engineer / Frontend Engineer',
@@ -276,13 +313,13 @@ const en = {
     },
   },
 
-  // Education Section
   education: {
-    title: 'Education',
+    heading: 'Education & certifications',
+    degreeLabel: 'Degree',
+    certLabel: 'Certificate',
     degree: "Bachelor's Degree in Information and Communication Engineering",
     university: 'Yarmouk Private University',
     year: '2026',
-    certificationsTitle: 'Certifications',
     certifications: [
       { name: 'Developing Front-End Apps with React', issuer: 'IBM' },
       {
@@ -293,37 +330,49 @@ const en = {
     ],
   },
 
-  // Contact Section
   contact: {
-    label: 'Get In Touch',
-    title: "Let's Build Something Great Together",
+    label: 'Contact',
+    title: "Have a project in mind? Let's talk.",
     description:
-      "I'm always interested in discussing new opportunities, innovative projects, and collaborations. Feel free to reach out!",
+      "Whether it's a new product, a dashboard that needs rebuilding or a full-time role, I'm happy to hear about it. Email is fastest; WhatsApp works too.",
+    status: 'Currently open to new opportunities',
     email: 'Email',
     whatsapp: 'WhatsApp',
     github: 'GitHub',
     linkedin: 'LinkedIn',
-    whatsapp: 'WhatsApp',
-    ctaTitle: 'Ready to collaborate?',
-    ctaDescription:
-      "Let's discuss your project and see how we can work together to bring your ideas to life.",
-    sendEmail: 'Send Email',
+    copy: 'Copy',
+    copyEmail: 'Copy email address',
+    copyPhone: 'Copy phone number',
+    copied: 'Copied to clipboard',
+    copyFailed: 'Could not copy — please copy it manually',
+    form: {
+      title: 'Send a message',
+      note: 'Your message opens in your email app, ready to send.',
+      name: 'Your name',
+      email: 'Email address',
+      message: 'What are you working on?',
+      send: 'Send message',
+      subject: 'Project enquiry from',
+      opening: 'Opening your email app…',
+      sent: 'Thanks — your message was sent.',
+      failed: 'Something went wrong. Please email me directly.',
+      errors: {
+        required: 'Please enter your name',
+        email: 'Enter a valid email address',
+        short: 'Please add a bit more detail (20+ characters)',
+      },
+    },
   },
 
-  // Footer
   footer: {
     title: 'Emad Alsmadi',
-    subtitle: 'Full-Stack Software Engineer',
-    message:
-      'Building scalable web applications and intelligent digital solutions.',
-    quickLinks: 'Quick Links',
-    connect: 'Connect',
+    message: 'Full-stack engineer building reliable, bilingual web products.',
+    backToTop: 'Back to top',
     copyright: 'All rights reserved.',
-    tagline: 'Crafted with precision and passion.',
+    built: 'Built with semantic HTML, modern CSS and vanilla JavaScript.',
   },
 };
 
-// Export for use in other modules
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = en;
 } else {

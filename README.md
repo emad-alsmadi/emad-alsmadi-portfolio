@@ -47,14 +47,15 @@ portfolio/
 
 ## 🎨 Design System
 
-The website uses a sophisticated dark theme with:
+All tokens live at the top of `css/style.css` (colours are OKLCH):
 
-- **Primary Background**: #0B1020
-- **Secondary Background**: #111827
-- **Card Background**: #151E30
-- **Primary Accent**: #6366F1 (Indigo)
-- **Secondary Accent**: #06B6D4 (Cyan)
-- **Typography**: Inter, Plus Jakarta Sans
+- **Brand colour**: one accent, controlled by `--hue` (default `162`, emerald). Change that one number to re-theme the whole site.
+- **Neutrals**: semantic tokens (`--surface-1/2/3`, `--text-strong/muted/subtle`, `--border-subtle/strong`) with separate dark and light values.
+- **Typography**: Geist (headings), Inter (body), JetBrains Mono (code and labels), IBM Plex Sans Arabic (Arabic).
+- **Scales**: 4px spacing, radius `6 / 10 / 16 / 24px`, layered shadows, motion `160 / 240 / 400ms`.
+- **Icons**: one inline SVG sprite at the top of `index.html` (Lucide-style UI icons + Simple Icons brand logos), used via `<svg><use href="#i-…"/></svg>`. No emojis.
+- **Project covers**: illustrated CSS mockups tinted per project with `--p-hue`. To use a real screenshot, replace the `.mock` block with `<img src="assets/images/projects/<slug>.webp" …>` (instructions are in a comment next to the first card).
+- **Contact form**: opens the visitor's email app by default. Set `data-endpoint` on `#contact-form` (e.g. a Formspree URL) to POST instead.
 
 ## ✨ Interactive Features
 
