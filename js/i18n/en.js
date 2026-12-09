@@ -408,7 +408,7 @@ const en = {
         ],
       },
       dentalclinic: {
-        category: 'Dental Clinic Website',
+        category: 'Online Booking Website',
         description:
           'A complete dental clinic website (ODental) that introduces patients to the clinic, its treatments and its doctors, and lets them book online by specialty and doctor, while preventing unavailable times and overbooking. Patients can follow their bookings from their account, and the admin manages doctors, patients and appointments from a dashboard with statistics and charts.',
         features: [
