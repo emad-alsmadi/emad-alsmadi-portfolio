@@ -350,14 +350,37 @@
     slot('title').textContent = $('.project-open', card).textContent;
     slot('desc').textContent = $('.project-desc', card).textContent;
 
+    // Features: grouped under headings when the card provides .feature-group
+    // blocks (each with an optional <h5> and a <ul>), otherwise a flat list.
     const features = slot('features');
     features.innerHTML = '';
-    $$('.project-features li', card).forEach((li) => {
+    const checkItem = (text) => {
       const item = document.createElement('li');
       item.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>';
-      item.append(li.textContent);
-      features.appendChild(item);
-    });
+      item.append(text);
+      return item;
+    };
+    const groups = $$('.project-features .feature-group', card).filter((g) => $('h5', g));
+    features.classList.toggle('has-groups', groups.length > 0);
+    if (groups.length) {
+      groups.forEach((group) => {
+        const items = $$('li', group);
+        const wrap = document.createElement('li');
+        wrap.className = 'feature-group';
+        const heading = document.createElement('h5');
+        heading.textContent = $('h5', group).textContent;
+        const count = document.createElement('span');
+        count.className = 'feature-count';
+        count.textContent = String(items.length);
+        heading.appendChild(count);
+        const list = document.createElement('ul');
+        items.forEach((li) => list.appendChild(checkItem(li.textContent)));
+        wrap.append(heading, list);
+        features.appendChild(wrap);
+      });
+    } else {
+      $$('.project-features li', card).forEach((li) => features.appendChild(checkItem(li.textContent)));
+    }
 
     const stack = slot('stack');
     stack.innerHTML = '';
